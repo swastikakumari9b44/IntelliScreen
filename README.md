@@ -12,7 +12,7 @@ Every generated question maintains **source traceability**, allowing the system 
 
 ## 🚀 Demo
 
-> 🎥 **Demo Video:** https://drive.google.com/drive/home?dmr=1&ec=wgc-drive-%5Bmodule%5D-goto**
+> 🎥 **Demo Video:** https://drive.google.com/file/d/1cJjwITdVY5FoFRKED87QKxOR22VaElgs/view?usp=drive_link**
 
 
 
